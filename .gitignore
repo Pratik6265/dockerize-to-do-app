@@ -1,0 +1,60 @@
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+*.swp
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+*.local
+
+# Docker
+docker-compose.override.yml
+
+# -------------
+# Backend (Ruby on Rails)
+# -------------
+backend/log/*
+backend/tmp/*
+!backend/log/.keep
+!backend/tmp/.keep
+backend/public/system
+backend/public/assets
+backend/vendor/bundle
+backend/.bundle
+backend/coverage/
+backend/storage/*
+!backend/storage/.keep
+backend/*.sqlite3
+backend/*.sqlite3-journal
+backend/config/master.key
+
+# -------------
+# Frontend (Node.js / Vite / React)
+# -------------
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/.eslintcache
+frontend/.vite/
+frontend/coverage/
